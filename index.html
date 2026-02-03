@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ikSoft - İnsan Kaynakları süreçlerinizi tek platformdan yönetin. Hakediş, puantaj, vardiya, işe alım ve daha fazlası için bütüncül yazılım çözümleri.">
+    <meta name="keywords" content="İK yazılımı, insan kaynakları yönetimi, puantaj takibi, hakediş hesaplama, İSG evrak, bordro yazılımı">
+    <title>ikSoft - İnsan Kaynakları Süreçlerinizi Tek Platformdan Yönetin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">
+                    <img src="iksoftlogosu.png" alt="ikSoft Logo" class="logo-img">
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#ozellikler">Özellikler</a></li>
+                    <li><a href="#nasil-calisir">Nasıl Çalışır</a></li>
+                    <li><a href="#neden-iksoft">Neden ikSoft</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+                <a href="#" class="btn btn-primary btn-small" onclick="openDemoModal(); return false;">Demo Talep Et</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+            <div class="hero-shape hero-shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-text">✨ Yeni Nesil İK Yönetimi</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-highlight">İnsan Kaynakları</span> Süreçlerinizi Tek Platformdan Yönetin
+                    </h1>
+                    <p class="hero-description">
+                        Tüm İK süreçlerinizi tek platformda birleştirin. Hakediş, puantaj, vardiya, işe alım ve daha fazlası için bütüncül çözümler.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Mutlu Müşteri</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">%99</div>
+                            <div class="stat-label">Uptime</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Destek</div>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#" class="btn btn-primary btn-large" onclick="openDemoModal(); return false;">
+                            <span>Ücretsiz Demo Talep Et</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#ozellikler" class="btn btn-secondary btn-large">Detayları İncele</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-slider">
+                        <img src="ikslider.png" alt="ikSoft Dashboard" class="slider-image">
+                        <div class="floating-card floating-card-top">
+                            <div class="floating-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="floating-content">
+                                <div class="floating-title">Vardiya Takibi</div>
+                                <div class="floating-text">Otomatik planlama</div>
+                            </div>
+                        </div>
+                        <div class="floating-card floating-card-left">
+                            <div class="floating-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="floating-content">
+                                <div class="floating-title">Hakediş</div>
+                                <div class="floating-text">Anında hesaplama</div>
+                            </div>
+                        </div>
+                        <div class="floating-card floating-card-right">
+                            <div class="floating-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="floating-content">
+                                <div class="floating-title">Personel Yönetimi</div>
+                                <div class="floating-text">Tek platform</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Logo Strip -->
+    <section class="trust-section">
+        <div class="container">
+            <p class="trust-text">Farklı sektörlerden yüzlerce firma tarafından tercih ediliyor</p>
+            <div class="logo-strip">
+                <div class="logo-item">
+                    <img src="referans1.webp" alt="Referans Firma 1" class="logo-img-item">
+                </div>
+                <div class="logo-item">
+                    <img src="referans2.png" alt="Referans Firma 2" class="logo-img-item">
+                </div>
+                <div class="logo-item">
+                    <img src="referans3.webp" alt="Referans Firma 3" class="logo-img-item">
+                </div>
+                <div class="logo-item">
+                    <img src="referans4.png" alt="Referans Firma 4" class="logo-img-item">
+                </div>
+                <div class="logo-item">
+                    <img src="referans5.webp" alt="Referans Firma 5" class="logo-img-item">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem → Solution Section -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Geleneksel İK Yönetiminden<br><span class="title-gradient">Modern Çözüme</span></h2>
+                <p class="section-subtitle">İşletmelerin ihtiyaçlarının standart kalıplara sığmadığının bilinciyle; şirketinizin iş akışlarına göre şekillenen, esnek ve ölçeklenebilir sistemler geliştiriyoruz.</p>
+            </div>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="card-icon problem-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3 class="card-title">Dağınık Sistemler</h3>
+                    <p class="card-description">Farklı yazılımlar arasında veri aktarımı, manuel işlemler ve zaman kaybı. Her modül ayrı bir sistemde çalışıyor.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon solution-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="card-title">Tek Platform Çözümü</h3>
+                    <p class="card-description">ikSoft çözümleri, yalnızca İK süreçlerini yönetmekle kalmaz; mevcut yazılımlar ile tam entegre çalışarak uçtan uca bir dijital yönetim altyapısı oluşturur.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="card-title">Stratejik Avantaj</h3>
+                    <p class="card-description">İK ve finans süreçlerini birbirini besleyen tek bir ekosistem haline getirerek daha şeffaf, kontrollü ve sürdürülebilir bir yönetim yapısı.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="ozellikler" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kapsamlı İK ve Finans Modülleri</h2>
+                <p class="section-subtitle">Kritik iş alanlarında zaman kaybını ve operasyonel yükü ortadan kaldıran çözümler</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card feature-card-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="feature-title">Hakediş & Puantaj Yönetimi</h3>
+                    <p class="feature-description">Otomatik hakediş hesaplamaları ve detaylı puantaj takibi ile işçilik maliyetlerinizi optimize edin. Gerçek zamanlı raporlama ve analiz imkanı.</p>
+                </div>
+                <div class="feature-card feature-card-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title">Vardiya ve Mesai Takibi</h3>
+                    <p class="feature-description">Esnek vardiya planlaması, mesai takibi ve fazla mesai yönetimi. Çalışanlarınızın zamanını verimli şekilde yönetin.</p>
+                </div>
+                <div class="feature-card feature-card-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">İşe Alım & Aday Yönetimi</h3>
+                    <p class="feature-description">Aday başvurularından işe alım sürecine kadar tüm adımları tek platformdan yönetin. CV havuzu, mülakat takibi ve onay süreçleri.</p>
+                </div>
+                <div class="feature-card feature-card-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <h3 class="feature-title">Özlük Dosyası & Evrak Yönetimi</h3>
+                    <p class="feature-description">Dijital özlük dosyaları, evrak arşivleme ve takip sistemi. Tüm belgelerinizi güvenli ve erişilebilir şekilde saklayın.</p>
+                </div>
+                <div class="feature-card feature-card-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">İSG Evrak Takibi</h3>
+                    <p class="feature-description">İş Sağlığı ve Güvenliği evraklarının dijital yönetimi, süre takibi ve uyumluluk raporlaması. Yasal gereklilikleri karşılayın.</p>
+                </div>
+                <div class="feature-card feature-card-6">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Bordro, Muhasebe ve Cari Süreçler</h3>
+                    <p class="feature-description">Otomatik bordro hesaplamaları, muhasebe entegrasyonu ve cari hesap yönetimi. İK ve finans süreçlerini tek çatı altında birleştirin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="nasil-calisir" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nasıl Çalışır?</h2>
+                <p class="section-subtitle">Modüler yapımız sayesinde ihtiyacınız olan modülleri seçin, büyüdükçe sisteminizi genişletin</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3 class="step-title">Kurulum & Entegrasyon</h3>
+                    <p class="step-description">Mevcut sistemlerinizle sorunsuz entegrasyon. Hızlı kurulum ve teknik destek ile kısa sürede aktif kullanıma başlayın.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="step-title">Süreçlere Özel Konfigürasyon</h3>
+                    <p class="step-description">Şirketinizin iş akışlarına göre özelleştirilmiş konfigürasyon. Standart kalıplara sığmayan ihtiyaçlarınız için esnek çözümler.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="step-title">Aktif Kullanım & Raporlama</h3>
+                    <p class="step-description">Tüm İK süreçlerinizi tek platformdan yönetin. Gerçek zamanlı raporlama ve analiz ile stratejik kararlar alın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why ikSoft Section -->
+    <section id="neden-iksoft" class="why-iksoft">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Neden ikSoft?</h2>
+                <p class="section-subtitle">Rakiplerden farkımız: Şirketinize özel çözümler, modüler yapı ve sınırsız ölçeklenebilirlik</p>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <div class="advantage-icon">1</div>
+                    <h3 class="advantage-title">Şirkete Özel İş Akışı</h3>
+                    <p class="advantage-description">Standart kalıplara sığmayan ihtiyaçlarınız için özelleştirilebilir iş akışları. Her şirket farklıdır, çözümünüz de öyle olmalı.</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">2</div>
+                    <h3 class="advantage-title">Modüler Yapı</h3>
+                    <p class="advantage-description">İhtiyacınız olan modülleri seçin, gereksiz özellikler için ödeme yapmayın. Büyüdükçe sisteminizi kolayca genişletin.</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">3</div>
+                    <h3 class="advantage-title">Entegrasyon Kabiliyeti</h3>
+                    <p class="advantage-description">Mevcut yazılımlarınızla sorunsuz entegrasyon. ERP, muhasebe ve diğer sistemlerle uçtan uca bağlantı.</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">4</div>
+                    <h3 class="advantage-title">Çok Kanallı Kullanım</h3>
+                    <p class="advantage-description">Web, mobil ve API erişimi ile her yerden, her zaman erişim. Çalışanlarınız ihtiyaç duydukları bilgilere anında ulaşsın.</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">5</div>
+                    <h3 class="advantage-title">Ölçeklenebilir Mimari</h3>
+                    <p class="advantage-description">Küçük işletmeden kurumsal holding yapılarına kadar büyüyen işletmelerin ihtiyaçlarını karşılayan güçlü altyapı.</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">6</div>
+                    <h3 class="advantage-title">Stratejik Avantaj</h3>
+                    <p class="advantage-description">İK süreçlerinizi yalnızca yönetmekle kalmaz, stratejik bir avantaja dönüştürür. Veri odaklı kararlar alın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section class="target-audience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Her Ölçekte İşletme İçin Çözüm</h2>
+                <p class="section-subtitle">Küçük işletmeden kurumsal holding yapılarına kadar tüm işletmeler için uygun çözümler</p>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="audience-title">Küçük Ölçekli İşletmeler</h3>
+                    <p class="audience-description">Temel İK süreçlerini dijitalleştirmek isteyen küçük işletmeler için başlangıç paketleri. Hızlı kurulum, düşük maliyet, yüksek verimlilik.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="audience-title">Orta Ölçekli Firmalar</h3>
+                    <p class="audience-description">Büyüyen işletmeler için gelişmiş modüller ve entegrasyon seçenekleri. Ölçeklenebilir yapı ile büyümenize ayak uydurun.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3 class="audience-title">Kurumsal & Holding Yapıları</h3>
+                    <p class="audience-description">Çoklu şirket yönetimi, merkezi raporlama ve gelişmiş entegrasyonlar. Kurumsal ihtiyaçlarınız için özel çözümler.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="demo" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">İK Süreçlerinizi Dijitalleştirmeye Hazır mısınız?</h2>
+                <p class="cta-description">ikSoft ile insan kaynakları süreçlerinizi tek platformdan yönetin. Ücretsiz demo ile çözümlerimizi keşfedin.</p>
+                <a href="#" class="btn btn-cta" onclick="openDemoModal(); return false;">Ücretsiz Demo Talep Et</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="iletisim" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="#" class="footer-logo-link">
+                        <img src="footerlogo.png" alt="ikSoft Logo" class="footer-logo-img">
+                    </a>
+                    <p class="footer-description">
+                        İnsan, süreç ve veriyi tek platformda buluşturan akıllı yazılım çözümleri. İK ve finans süreçlerinizi stratejik bir avantaja dönüştürün.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Ürün</h4>
+                    <ul class="footer-links">
+                        <li><a href="#ozellikler">Özellikler</a></li>
+                        <li><a href="#nasil-calisir">Nasıl Çalışır</a></li>
+                        <li><a href="#neden-iksoft">Neden ikSoft</a></li>
+                        <li><a href="#" onclick="openDemoModal(); return false;">Demo Talep Et</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Şirket</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Hakkımızda</a></li>
+                        <li><a href="#">İletişim</a></li>
+                        <li><a href="#">Kariyer</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">İletişim</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope contact-icon"></i> info@iksoft.com.tr</li>
+                        <li><i class="fas fa-phone contact-icon"></i> +90 549 838 43 00</li>
+                        <li><i class="fas fa-map-marker-alt contact-icon"></i> Esentepe Mah. Talatpaşa Cad. N:5/1 Şişli/İstanbul</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ikSoft. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Modal -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Ücretsiz Demo Talep Formu</h2>
+                <button class="modal-close" onclick="closeDemoModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="demoForm" class="demo-form">
+                <div class="form-group">
+                    <label for="name">Ad Soyad <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="Adınız ve soyadınız">
+                </div>
+                <div class="form-group">
+                    <label for="company">Şirket Adı <span class="required">*</span></label>
+                    <input type="text" id="company" name="company" required placeholder="Şirket adınız">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="ornek@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" required placeholder="05XX XXX XX XX">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mesajınız</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Eklemek istediğiniz bilgiler..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <i class="fab fa-whatsapp"></i> WhatsApp ile Gönder
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Modal açma/kapama fonksiyonları
+        function openDemoModal() {
+            const modal = document.getElementById('demoModal');
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            
+            // Modal açıldığında formun başına scroll et
+            setTimeout(function() {
+                const modalContent = modal.querySelector('.modal-content');
+                const form = modal.querySelector('.demo-form');
+                if (form && modalContent) {
+                    modalContent.scrollTop = 0;
+                }
+            }, 10);
+        }
+
+        function closeDemoModal() {
+            document.getElementById('demoModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Modal dışına tıklanınca kapat
+        window.onclick = function(event) {
+            const modal = document.getElementById('demoModal');
+            if (event.target == modal) {
+                closeDemoModal();
+            }
+        }
+
+        // Form gönderme
+        document.getElementById('demoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const company = document.getElementById('company').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            // WhatsApp mesaj formatı
+            const whatsappMessage = `Merhaba, ikSoft Demo Talebi
+
+Ad Soyad: ${name}
+Şirket: ${company}
+E-posta: ${email}
+Telefon: ${phone}
+${message ? `Mesaj: ${message}` : ''}
+
+Ücretsiz demo talep ediyorum.`;
+
+            // WhatsApp URL oluştur
+            const whatsappNumber = '905498384300';
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // WhatsApp'ı yeni sekmede aç
+            window.open(whatsappUrl, '_blank');
+            
+            // Formu temizle ve modalı kapat
+            document.getElementById('demoForm').reset();
+            closeDemoModal();
+        });
+    </script>
+</body>
+</html>
